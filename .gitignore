@@ -1,0 +1,7 @@
+.env
+__pycache__
+cache
+test.js
+test.py
+scrap.txt
+temp.txt
